@@ -85,7 +85,7 @@ st.title("🛡️ Phân tích & Phát hiện Tin nhắn Rác")
 
 with st.sidebar:
     st.header("📊 Thông số Model")
-    st.write(f"- Mẫu huấn luyện: **{len(df_train)}**")
+    st.write(f"- Mẫu huấn luyện: **5097**")
     st.write(f"- Từ vựng (|V|): **{len(model.vocab)}**")
     st.info("Độ chính xác tham chiếu (NB): **81.23%**")
 
